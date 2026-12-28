@@ -35,3 +35,7 @@ header.nav .navlinks a.nav-test:hover,header.nav .navlinks a.nav-test:focus-visi
 header.nav .navlinks a.nav-test .nav-tag{display:inline-block!important;-webkit-text-fill-color:#fff!important;background:#2d6962!important;color:#fff!important;border-radius:999px!important;padding:3px 8px!important;font-size:10.5px!important;line-height:1.3!important;font-weight:700!important}
 @media (max-width:1200px){header.nav .navlinks a.nav-test{padding:8px 9px 8px 15px!important;margin:4px 0 8px!important}header.nav .navlinks a.nav-test .nav-tag{font-size:12px!important}}
 #elige-camino{scroll-margin-top:36px}
+/* Agendar dentro del menú ☰ (28 dic 2026) */
+header.nav .navlinks a.nav-agendar{display:none!important}
+@media (max-width:1200px){header.nav .navlinks a.nav-agendar,header.nav nav.navlinks.open a.nav-agendar.nav-agendar{display:block!important;align-self:stretch!important;margin-top:12px!important;padding:14px 18px!important;border:0!important;border-radius:999px!important;background:#0d3a3c!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-weight:700!important;text-align:center!important}}
+@media (min-width:600px) and (max-width:1200px){header.nav .navlinks a.nav-agendar{align-self:flex-start!important}}

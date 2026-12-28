@@ -2,5 +2,6 @@
 if(!b){b=document.createElement('button');b.className='menu';b.setAttribute('aria-label','Abrir menú');b.setAttribute('aria-expanded','false');b.textContent='☰';h.insertBefore(b,nav);}
 if(!b.dataset.listo){b.dataset.listo='1';b.addEventListener('click',function(){var o=nav.classList.toggle('open');b.setAttribute('aria-expanded',String(o));b.textContent=o?'×':'☰'});
 nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='☰'})});}
+if(!nav.querySelector('.nav-agendar')){var ag=document.createElement('a');ag.className='nav-agendar';ag.href='https://wa.me/15559323763?text=Hola%2C%20quiero%20agendar%20una%20evaluaci%C3%B3n%20con%20el%20Dr.%20Assadi';ag.target='_blank';ag.rel='noopener';ag.textContent='Agendar por WhatsApp ↗';nav.appendChild(ag);ag.addEventListener('click',function(){nav.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='☰'});}
 var clean=function(p){return p.replace(/\.html$/,'').replace(/\/index$/,'/').replace(/(.)\/$/,'$1')};
 var here=clean(location.pathname);nav.querySelectorAll('a').forEach(function(a){var p=(a.getAttribute('href')||'').split('#')[0];if(p&&p!=='/'&&clean(p)===here)a.setAttribute('aria-current','page')});})();
